@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Công Ty</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1976d2;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .banner {
+            background: url('https://picsum.photos/1200/400') no-repeat center;
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .products {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            width: 30%;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            background: #1976d2;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #0d47a1;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CÔNG TY KỸ THUẬT ABC</h1>
+    <p>Chuyên thiết bị công nghiệp</p>
+</header>
+
+<nav>
+    <a href="#">Trang chủ</a>
+    <a href="#">Sản phẩm</a>
+    <a href="#">Dịch vụ</a>
+    <a href="#">Liên hệ</a>
+</nav>
+
+<div class="banner">
+    GIẢI PHÁP TỰ ĐỘNG HÓA
+</div>
+
+<div class="container">
+
+    <h2>Sản phẩm nổi bật</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://picsum.photos/300/200">
+            <h3>Cảm biến nhiệt độ</h3>
+            <p>Độ chính xác cao, dùng trong công nghiệp</p>
+            <button>Mua ngay</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/301/200">
+            <h3>Cảm biến áp suất</h3>
+            <p>Chịu áp cao, bền bỉ</p>
+            <button>Mua ngay</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/302/200">
+            <h3>Flow meter</h3>
+            <p>Đo lưu lượng chính xác</p>
+            <button>Mua ngay</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Công ty ABC | Email: contact@abc.com</p>
+</footer>
+
+</body>
+</html>
